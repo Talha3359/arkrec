@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" fill="none">
+  <path d="M100 20L40 50V90C40 130 70 165 100 180C130 165 160 130 160 90V50L100 20Z" fill="#64748b"/>
+  <path d="M100 40L60 60V90C60 120 80 145 100 160C120 145 140 120 140 90V60L100 40Z" fill="#cbd5e1"/>
+  <circle cx="140" cy="140" r="40" fill="#1e293b"/>
+  <circle cx="140" cy="140" r="35" fill="#475569"/>
+  <circle cx="140" cy="130" r="12" fill="#cbd5e1"/>
+  <path d="M140 145C150 145 158 152 158 160V165H122V160C122 152 130 145 140 145Z" fill="#cbd5e1"/>
+</svg>
